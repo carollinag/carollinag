@@ -1,18 +1,10 @@
 # Oi, eu sou a Maria 👋
 
-**Analista de Dados migrando para Engenharia de Dados.** Construo pipelines que levam o dado da origem
-até o dashboard, com testes para que os números sejam confiáveis.
+Sou **Analista de Dados** em transição para **Engenharia de Dados**, com background em engenharia de software.
+Aqui você encontra meus projetos pessoais e estudos: pipelines, modelagem e testes para que os números
+sejam confiáveis da origem ao dashboard.
 
-- 🔭 **Hoje:** Analista de Dados numa empresa B2B de tecnologia para iGaming regulado. Construo pipelines ETL
-  com Apache NiFi, estou migrando fluxos do NiFi para o Apache Airflow e trabalho com conciliação financeira
-  e modelagem dimensional.
-- 💻 **Antes:** Engenheira de Software (Java, Spring Cloud, APIs REST, ETL com NiFi/Groovy, RPA com Playwright, Docker).
-- 🩺 **Antes da tecnologia:** fisioterapeuta. Mudei de carreira e continuo gostando de entender o "porquê"
-  por trás de cada número.
-- 🌱 **Estudando:** dbt, contratos de dados, Spark e arquiteturas lakehouse.
-- ☁️ **Certificada AWS Cloud Practitioner**
-
-## ⭐ Projeto em destaque
+## ⭐ Projetos
 
 **[garmin-data-product](https://github.com/carollinag/garmin-data-product)**: pipeline de ponta a ponta com os dados
 do meu relógio Garmin, pensado como um **data product**.
